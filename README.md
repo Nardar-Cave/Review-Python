@@ -918,5 +918,21 @@ else:
 **Operador NÃO - *Inversor* - (not):** Este operador recebe um único operando e inverte seu valor booleano. Ele converte valores truthy em False e valores falsy em True. Diferente dos operadores anteriores que vimos, not sempre retorna True ou False. Aqui estão alguns exemplos:
 
 ```python
+print(not '') # True, because empty string is falsy
+print(not 'Hello') # False, because non-empty string is truthy
+print(not 0) # True, because 0 is falsy
+print(not 1) # False, because 1 is truthy
+print(not False) # True, because False is falsy
+print(not True) # False, because True is truthy
+```
 
+Aqui está um exemplo do operador not em uma condicional:
+
+```python
+is_admin = False
+
+if not is_admin:
+    print('Access denied for non-administrators.') # Access denied for non-administrators.
+else:
+    print('Welcome, Administrator!')
 ```
